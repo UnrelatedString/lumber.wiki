@@ -1,7 +1,7 @@
 This is a list of functions implemented or planned in [insert language name].
 
-| Token | Bytes | Pops | Pushes |
+| Token | Bytes | Pops | Effect |
 | ----- | ----- | ---- | ------ |
-| `plus` | unassigned | two integers | their sum. |
-| `prime` | unassigned | one integer | either assert that it's prime and push it back, or push a boolean. I haven't thought this through. |
-| `do` | unassigned | one list of functions | pipe the current stack through the list. |
+| `plus` | unassigned | two integers | Pushes their sum. |
+| `prime` | unassigned | one integer | Either asserts that it's prime and pushes it back, or pushes a boolean. I haven't thought this through. |
+| `do` | unassigned | one list of functions | Pipes the current stack through the list. |
