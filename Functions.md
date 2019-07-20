@@ -7,4 +7,4 @@ This is a list of functions implemented or planned in [insert language name].
 | `do` | unassigned | one list of functions | Pipes the current stack through the list. |
 | `dup` | unassigned | one of anything | Pushes it twice. |
 | `cut` | unassigned | nothing | Discards all previous choice points. (Just within the current list of functions?) |
-| `ddump` | unassigned | nothing | Imperatively writes the whole stack to standard output, with every element using its internal representation. |
+| `sdump` | unassigned | nothing | Imperatively writes the internal representation of the current accessible program state to standard output. |
