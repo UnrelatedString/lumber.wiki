@@ -5,7 +5,7 @@ This is a list of functions implemented or planned in [insert language name].
 | `plus` | unassigned | two integers | Pushes their sum. |
 | `prime` | unassigned | one integer | Either asserts that it's prime and pushes it back, or pushes a boolean. I haven't thought this through. |
 | `do` | unassigned | one list of functions | Pipes the current stack through the list. |
-| `do-on` | unassigned | one list of functions, one list of values | Applies the functions to the given stack argument. |
+| `do_on` | unassigned | one list of functions, one list of values | Applies the functions to the given stack argument. |
 | `dup` | unassigned | one of anything | Pushes it twice. |
 | `cut` | unassigned | nothing | Discards all previous choice points. (Just within the current list of functions?) |
 | `sdump` | unassigned | nothing | Imperatively writes the internal representation of the current accessible program state to standard output. |
