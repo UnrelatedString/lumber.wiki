@@ -1,3 +1,5 @@
+All that stuff about *a* stack? Screw that. Bins
+
 This will be a stack-based golflang that I'll probably implement in SWI-Prolog, with the core idea of every command being a function mapping one stack state to another, and some attempt at homoiconicity. Control flow will most likely revolve around executing lists of commands represented as actual lists in the code, either on the same stack or a sub-stack supplied as a list, and use of code written on lines other than the first (or last?) will probably be by accessing their representations as lists of commands, although I'm not entirely sure how to best go about that 
 (idea: each line is determined to use so many other lines, and it's all parsed like that?), or if that will be the main way of representing code as data for use by other code.
 
